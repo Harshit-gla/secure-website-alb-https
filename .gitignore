@@ -1,0 +1,8 @@
+# Exclude private keys & local credentials
+*.pem
+*.key
+*.csr
+
+# Operating System files
+.DS_Store
+Thumbs.db
